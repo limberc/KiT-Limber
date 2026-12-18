@@ -10,7 +10,7 @@
 
 > KiT-2 is a candlestick (K-line) foundation model trained on U.S. equities and on-chain crypto (Uniswap v3 tokens on Ethereum, Base and Arbitrum). It generates joint future paths for a group of instruments by flow matching, and is the smaller, faster successor of [KiT](https://github.com/Luciferbobo/KiT) ([arXiv:2609.34507](https://arxiv.org/abs/2609.34507)).
 
-> ⚠️ For research purposes only. Not financial advice.
+> ⚠️ For research purposes only. Not financial advice. :wink:
 
 ## 📖 Model
 
